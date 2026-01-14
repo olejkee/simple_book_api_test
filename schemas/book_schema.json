@@ -1,0 +1,13 @@
+{
+  "type": "object",
+  "properties": {
+    "id": {"type": "integer"},
+    "name": {"type": "string"},
+    "author": {"type": "string"},
+    "type": {"type": "string"},
+    "price": {"type": "number"},
+    "current-stock": {"type": "integer"},
+    "available": {"type": "boolean"}
+  },
+  "required": ["id", "name", "type"]
+}
